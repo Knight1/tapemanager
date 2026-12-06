@@ -3,7 +3,7 @@ module github.com/Knight1/tapemanager
 go 1.27.3
 
 require (
-	filippo.io/age v1.3.2
+	filippo.io/age v1.4.0
 	github.com/klauspost/reedsolomon v1.14.2
 	golang.org/x/crypto v0.57.0
 )
